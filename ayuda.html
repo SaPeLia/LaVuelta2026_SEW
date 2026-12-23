@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ayuda</title>
+
+    <meta name="author" content="Sahilpreet Singh Kaur" />
+    <meta name="description" content="Documento de ayuda del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Enlace a las hojas de estilo -->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con La Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el proyecto" aria-current="page">Ayuda</a>
+
+        </nav>
+    </header>
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+        </search>
+        <a href="php/admin.php" title="Acceso a la administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li> &gt;&gt; </li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Navegación y buscador</h3>
+            <p>
+                Todas las páginas del proyecto cuentan con un menú de navegación en la
+                cabecera para acceder a las distintas secciones; en dispositivos móviles,
+                este menú se muestra u oculta pulsando el botón situado junto al título.
+                Además, debajo de la cabecera se incluye un buscador que permite localizar
+                y resaltar en amarillo cualquier término dentro del documento actual.
+            </p>
+        </section>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>
+                La página de inicio presenta el proyecto LaVuelta2026 y permite
+                acceder a sus diferentes apartados mediante el menú de navegación.
+                Además, incluye un carrusel automático de fotografías sobre la
+                competición obtenidas desde Flickr y una sección de noticias de
+                actualidad relacionadas con La Vuelta y el equipo Groupama-FDJ United.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>
+                Esta sección presenta información sobre un ciclista, sus datos
+                deportivos y sus resultados en competición. También incluye
+                recursos multimedia, como imágenes, un vídeo de presentación
+                y un audio.
+            </p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>
+                En esta página se muestra información sobre el equipo Groupama-FDJ United,
+                incluyendo su código UCI, el país al que representa, el nombre de su
+                director y su categoría. También se presenta la alineación real de corredores
+                del equipo en La Vuelta 2026 ordenada por dorsal, con información individual
+                de cada ciclista, como su nombre, dorsal, fecha de nacimiento y nacionalidad.
+            </p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>
+                Este apartado permite cargar un archivo XML local con los datos de una
+                etapa (Jaén a Sierra de la Pandera) para mostrar dinámicamente su
+                información general y referencias, las clasificaciones (de la etapa,
+                general y por equipos), una galería multimedia con fotografías, vídeo y
+                audio, el gráfico de altimetría y un mapa dinámico interactivo con el
+                recorrido trazado a partir de su archivo KML.
+            </p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>
+                Esta sección muestra los datos geográficos de la ciudad de salida de
+                la etapa (Jaén), como su país, gentilicio, población y coordenadas,
+                junto con la información meteorológica actual obtenida en tiempo real:
+                estado del cielo, temperatura, sensación térmica, humedad, presión
+                atmosférica, velocidad y dirección del viento y horas de salida y
+                puesta del sol.
+            </p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>
+                En este apartado se muestran dinámicamente las clasificaciones
+                oficiales de La Vuelta 2026 obtenidas desde la base de datos: la
+                clasificación individual de la última etapa disputada, la clasificación
+                general individual acumulada (teniendo en cuenta bonificaciones,
+                penalizaciones y abandonos) y la clasificación general por equipos
+                calculada a partir de los tres mejores tiempos de cada escuadra en
+                cada etapa.
+            </p>
+        </section>
+
+        <section>
+            <h3>Administración</h3>
+            <p>
+                Mediante el enlace Admin situado junto al buscador se accede a la
+                zona privada protegida por contraseña, desde donde el administrador
+                puede crear, borrar o reinicializar la base de datos, así como cargar
+                la información de etapas (CSV), equipos y corredores (JSON), abandonos
+                (XML) y clasificaciones por etapa.
+            </p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>
+                Esta página reúne contenidos interactivos relacionados con
+                el ciclismo y La Vuelta mediante un cuestionario sobre la etapa
+                de Jaén a Sierra de la Pandera. Al enviar las respuestas, el sistema
+                evalúa automáticamente los aciertos y muestra debajo del formulario
+                la puntuación obtenida junto con la valoración de dureza y la descripción
+                aportadas por el usuario.
+            </p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>
+                Esta página explica la finalidad de las diferentes secciones
+                y herramientas del proyecto LaVuelta2026.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Trabajo realizado por Sahilpreet Singh Kaur</p>
+        <address>
+            <a href="mailto:UO308272@uniovi.es">UO308272@uniovi.es</a>
+        </address>
+        <p>Universidad de Oviedo</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Sahilpreet Singh Kaur" />
+    <meta name="description" content="Documento ciclista del proyecto LaVuelta2026" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista" aria-current="page">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos relacionados con La Vuelta">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el proyecto">Ayuda</a>
+        </nav>
+    </header>
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+        </search>
+        <a href="php/admin.php" title="Acceso a la administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li> &gt;&gt; </li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+    <main>
+        <h2>Clément Berthet</h2>
+        <section>
+            <h3>
+                Datos Personales
+            </h3>
+            <ul>
+
+                <li>Clément Berthet</li>
+                <li>02/08/1997</li>
+                <li>Francia</li>
+                <li>GROUPAMA-FDJ UNITED</li>
+                <li>91</li>
+
+            </ul>
+            <picture>
+                <source media="(max-width: 768px)" srcset="multimedia/imgClementBerthetMovil.png" width="100"
+                    height="155">
+                <source media="(max-width: 1024px)" srcset="multimedia/imgClementBerthetTablet.png" width="200"
+                    height="303">
+                <img src="multimedia/imgClementBerthet.png" alt="Imagen del ciclista Clément Berthet" width="300"
+                    height="455" />
+
+            </picture>
+        </section>
+        <section>
+            <h3>
+                Datos equipos
+            </h3>
+            <ol>
+                <li>
+                    Delko
+                </li>
+                <li>
+                    AG2R Citroën
+                </li>
+                <li>
+                    Groupama-FDJ United
+                </li>
+            </ol>
+        </section>
+        <section>
+            <h3>Temporada 2025</h3>
+
+            <table>
+                <caption>Resultados de Clément Berthet en la temporada 2025</caption>
+                <tr>
+                    <th id="datos" scope="col">Nombre del dato</th>
+                    <th id="resultado" scope="col">Resultado</th>
+                </tr>
+                <tr>
+                    <th id="carrera1" scope="row">Mercan'Tour Classic Alpes-Maritimes</th>
+                    <td headers="carrera1 resultado">5º</td>
+                </tr>
+                <tr>
+                    <th id="carrera2" scope="row">National Championships France ME - Road Race</th>
+                    <td headers="carrera2 resultado">6º</td>
+                </tr>
+                <tr>
+                    <th id="carrera3" scope="row">Classic Grand Besançon Doubs</th>
+                    <td headers="carrera3 resultado">8º</td>
+                </tr>
+                <tr>
+                    <th id="carrera4" scope="row">Second stage of the Vuelta a Burgos</th>
+                    <td headers="carrera4 resultado">11º</td>
+                </tr>
+                <tr>
+                    <th id="carrera5" scope="row">First stage of the Tour de Romandie</th>
+                    <td headers="carrera5 resultado">12º</td>
+                </tr>
+                <tr>
+                    <th id="carrera6" scope="row">Second stage of the Tour de Romandie</th>
+                    <td headers="carrera6 resultado">13º</td>
+                </tr>
+            </table>
+
+        </section>
+        <section>
+            <h3>Multimedia</h3>
+
+            <p>
+                Equipo
+                <a href="https://www.lavuelta.es/es/equipo/GFC/groupama-fdj-united">
+                    GROUPAMA-FDJ UNITED
+                </a>
+                en la Vuelta Ciclista a España 2026.
+            </p>
+            <h4>Vídeo de presentación del equipo</h4>
+            <video controls poster="multimedia/alineacionEquipo.png">
+                <source src="multimedia/videoPresentacion.mp4" type="video/mp4">
+                <source src="multimedia/videoPresentacion.webm" type="video/webm">
+                Tu navegador no admite la reproducción de vídeo.
+            </video>
+            <h4>Audio</h4>
+
+            <audio controls>
+                <source src="multimedia/audioPresentacion.mp3" type="audio/mpeg">
+                <source src="multimedia/audioPresentacion.wav" type="audio/wav">
+                Tu navegador no admite la reproducción de audio.
+            </audio>
+        </section>
+
+
+
+
+    </main>
+    <footer>
+        <p>Trabajo realizado por Sahilpreet Singh Kaur</p>
+        <address>
+            <a href="mailto:UO308272@uniovi.es">UO308272@uniovi.es</a>
+        </address>
+        <p>Universidad de Oviedo</p>
+    </footer>
+
+
+</body>
+
+</html>

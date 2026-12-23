@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<defs>
+  <pattern id="rayado" width="8" height="9" patternUnits="userSpaceOnUse">
+    <line x1="0" y1="8" x2="8" y2="8" stroke="#8c1d10" stroke-width="1" opacity="0.35"/>
+  </pattern>
+</defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="480" y="28" text-anchor="middle" font-family="Arial" font-size="18" font-weight="bold" fill="#222">Perfil altimétrico de la etapa</text>
+<line x1="75" y1="455.00" x2="915" y2="455.00" stroke="#e5e5e5" stroke-width="1"/>
+<text x="65" y="459.00" text-anchor="end" font-family="Arial" font-size="11" fill="#444">500 m</text>
+<line x1="75" y1="377.86" x2="915" y2="377.86" stroke="#e5e5e5" stroke-width="1"/>
+<text x="65" y="381.86" text-anchor="end" font-family="Arial" font-size="11" fill="#444">900 m</text>
+<line x1="75" y1="300.71" x2="915" y2="300.71" stroke="#e5e5e5" stroke-width="1"/>
+<text x="65" y="304.71" text-anchor="end" font-family="Arial" font-size="11" fill="#444">1300 m</text>
+<line x1="75" y1="223.57" x2="915" y2="223.57" stroke="#e5e5e5" stroke-width="1"/>
+<text x="65" y="227.57" text-anchor="end" font-family="Arial" font-size="11" fill="#444">1700 m</text>
+<line x1="75.00" y1="185" x2="75.00" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="75.00" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">0</text>
+<line x1="183.74" y1="185" x2="183.74" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="183.74" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">20</text>
+<line x1="292.48" y1="185" x2="292.48" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="292.48" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">40</text>
+<line x1="401.21" y1="185" x2="401.21" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="401.21" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">60</text>
+<line x1="509.95" y1="185" x2="509.95" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="509.95" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">80</text>
+<line x1="618.69" y1="185" x2="618.69" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="618.69" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">100</text>
+<line x1="727.43" y1="185" x2="727.43" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="727.43" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">120</text>
+<line x1="836.17" y1="185" x2="836.17" y2="455" stroke="#f2f2f2" stroke-width="1"/>
+<text x="836.17" y="473" text-anchor="middle" font-family="Arial" font-size="11" fill="#444">140</text>
+<polygon points="75,455 75.00,440.92 93.49,439.57 124.48,433.79 148.40,406.79 208.75,387.50 254.96,381.71 362.61,397.14 389.80,416.43 407.74,435.71 440.36,445.36 522.46,362.43 522.46,310.36 625.21,412.57 669.25,397.14 744.28,416.43 747.00,368.21 751.35,387.50 799.19,320.00 833.45,374.00 869.33,320.00 915.00,198.50 915.00,198.50 915,455" fill="#e23b26" stroke="none"/>
+<polygon points="75,455 75.00,440.92 93.49,439.57 124.48,433.79 148.40,406.79 208.75,387.50 254.96,381.71 362.61,397.14 389.80,416.43 407.74,435.71 440.36,445.36 522.46,362.43 522.46,310.36 625.21,412.57 669.25,397.14 744.28,416.43 747.00,368.21 751.35,387.50 799.19,320.00 833.45,374.00 869.33,320.00 915.00,198.50 915.00,198.50 915,455" fill="url(#rayado)" stroke="none"/>
+<polyline points="75.00,440.92 93.49,439.57 124.48,433.79 148.40,406.79 208.75,387.50 254.96,381.71 362.61,397.14 389.80,416.43 407.74,435.71 440.36,445.36 522.46,362.43 522.46,310.36 625.21,412.57 669.25,397.14 744.28,416.43 747.00,368.21 751.35,387.50 799.19,320.00 833.45,374.00 869.33,320.00 915.00,198.50 915.00,198.50" fill="none" stroke="#9e1f12" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="75" y1="455" x2="915" y2="455" stroke="#222" stroke-width="1.8"/>
+<line x1="75" y1="185" x2="75" y2="455" stroke="#222" stroke-width="1.8"/>
+<text x="495.0" y="504" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">Distancia desde la salida (km)</text>
+<text x="20" y="320.0" transform="rotate(-90 20 320.0)" text-anchor="middle" font-family="Arial" font-size="13" fill="#222">Altitud (m)</text>
+<circle cx="75.00" cy="440.92" r="3" fill="#222"/>
+<circle cx="93.00" cy="412.92" r="10.5" fill="#4fb6db"/>
+<text x="93.00" y="416.42" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">S</text>
+<text x="96.50" y="396.92" transform="rotate(-90 96.50 396.92)" font-family="Arial" font-size="10.5" font-weight="bold" fill="#222">Jaén (573 m)</text>
+<line x1="522.46" y1="455" x2="522.46" y2="293.36" stroke="#222" stroke-width="1.2"/>
+<circle cx="522.46" cy="310.36" r="3" fill="#222"/>
+<circle cx="522.46" cy="282.36" r="10.5" fill="#b16ca8"/>
+<text x="522.46" y="285.86" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">2</text>
+<text x="525.96" y="266.36" transform="rotate(-90 525.96 266.36)" font-family="Arial" font-size="10.5" font-weight="bold" fill="#222">Puerto de Los Villares (1250 m)</text>
+<line x1="747.00" y1="455" x2="747.00" y2="351.21" stroke="#222" stroke-width="1.2"/>
+<circle cx="747.00" cy="368.21" r="3" fill="#222"/>
+<circle cx="747.00" cy="340.21" r="10.5" fill="#7e5599"/>
+<text x="747.00" y="343.71" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">S</text>
+<text x="750.50" y="324.21" transform="rotate(-90 750.50 324.21)" font-family="Arial" font-size="10.5" font-weight="bold" fill="#222">intermedio (950 m)</text>
+<line x1="799.19" y1="455" x2="799.19" y2="303.00" stroke="#222" stroke-width="1.2"/>
+<circle cx="799.19" cy="320.00" r="3" fill="#222"/>
+<circle cx="799.19" cy="292.00" r="10.5" fill="#b16ca8"/>
+<text x="799.19" y="295.50" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">2</text>
+<text x="802.69" y="276.00" transform="rotate(-90 802.69 276.00)" font-family="Arial" font-size="10.5" font-weight="bold" fill="#222">Puerto de Locubín (1200 m)</text>
+<line x1="915.00" y1="455" x2="915.00" y2="214.00" stroke="#222" stroke-width="1.2"/>
+<circle cx="915.00" cy="198.50" r="3" fill="#222"/>
+<circle cx="915.00" cy="203.00" r="10.5" fill="#b16ca8"/>
+<text x="915.00" y="206.50" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">2</text>
+<circle cx="915.00" cy="179.00" r="10.5" fill="#d93420"/>
+<text x="915.00" y="182.50" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold" fill="white">M</text>
+<text x="918.50" y="163.00" transform="rotate(-90 918.50 163.00)" font-family="Arial" font-size="10.5" font-weight="bold" fill="#222">Sierra de la Pandera (1830 m)</text>
+</svg>
